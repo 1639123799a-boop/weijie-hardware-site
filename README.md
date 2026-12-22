@@ -4,6 +4,9 @@
 
 > 当前为**可预览、可部署的首版**。联系方式、部分业务描述和上线域名需要工厂确认后补齐，详见 [资料补充清单](docs/资料补充清单.md)。
 
+- **GitHub 仓库**：<https://github.com/1639123799a-boop/weijie-hardware-site>
+- **在线访问（GitHub Pages）**：<https://1639123799a-boop.github.io/weijie-hardware-site/>
+
 ## 1. 怎么打开
 
 最简单：直接双击 `index.html`，或双击 `打开预览.bat`，用 Chrome / Edge 打开即可。

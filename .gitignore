@@ -1,0 +1,10 @@
+# Local QA artifacts and tool caches (not part of the website)
+_review/
+tools/_deps/
+tools/_fontpkg/
+tools/_fonts/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
